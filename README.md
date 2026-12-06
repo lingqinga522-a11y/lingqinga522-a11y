@@ -50,6 +50,7 @@
 | 项目 | 说明 |
 | --- | --- |
 | [astrbot_plugin_github](https://github.com/lingqinga522-a11y/astrbot_plugin_github) | AstrBot 的 GitHub 互联插件，群聊内查询与管理 Issue，同时作为 LLM 工具暴露 |
+| [astrbot_plugin_ticket](https://github.com/lingqinga522-a11y/astrbot_plugin_ticket) | 私信工单插件：分类、优先级、搜索、统计，SQLite 持久化 |
 | [qingyu-toy](https://github.com/lingqinga522-a11y/qingyu-toy) | 终端里的小玩具：方块雨、Steve 像素画、今日运势、模拟延迟 |
 
 ## 一些实话
